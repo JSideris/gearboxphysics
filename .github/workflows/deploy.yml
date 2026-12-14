@@ -29,8 +29,12 @@ jobs:
       - uses: actions/setup-node@v4
         if: steps.secrets.outputs.skip != 'true'
         with:
-          node-version: "22"
+          node-version-file: ".nvmrc"
           cache: npm
+
+      - name: Show Node and npm versions
+        if: steps.secrets.outputs.skip != 'true'
+        run: node -v && npm -v
 
       - run: npm ci
         if: steps.secrets.outputs.skip != 'true'

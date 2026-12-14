@@ -22,6 +22,8 @@ Engine origins live in `src/engines.ts` so additional engines can be added as ro
 
 ## Local development
 
+Requires **Node.js 22** (see `.nvmrc`) and npm 10.
+
 ```bash
 npm ci
 npm run dev      # wrangler dev
