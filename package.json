@@ -1,0 +1,27 @@
+{
+	"name": "gearboxphysics",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Umbrella site for Gearbox2D and Gearbox3D physics engines",
+	"type": "module",
+	"engines": {
+		"node": "22.x",
+		"npm": ">=10 <11"
+	},
+	"scripts": {
+		"dev": "wrangler dev",
+		"test": "vitest run",
+		"deploy": "wrangler deploy",
+		"typecheck": "tsc --noEmit"
+	},
+	"devDependencies": {
+		"@cloudflare/workers-types": "^4.20251213.0",
+		"@types/node": "^22.19.1",
+		"typescript": "^5.9.3",
+		"vitest": "^3.2.4",
+		"wrangler": "^4.54.0"
+	},
+	"overrides": {
+		"@types/node": "$@types/node"
+	}
+}
